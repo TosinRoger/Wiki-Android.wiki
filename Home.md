@@ -6,7 +6,7 @@ Alguns exemplos para criar um ActionBar personalizado. No onCreate adicione um l
 
 `
 	@Override
-	protected void onCreate(Bundle savedInstanceState) 
+	protected void onCreate(Bundle savedInstanceState) {
 
 		ActionBar actionBar = getActionBar();
 		actionBar.setCustomView(R.layout.actionbar);
