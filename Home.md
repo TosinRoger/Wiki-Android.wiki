@@ -4,7 +4,7 @@
 Alguns exemplos para criar um ActionBar personalizado. No onCreate adicione um layout no actionBar e para colocar somente o layout personalizado adicione a tag ActionBar.DISPLAY_SHOW_CUSTOM no setDisplayOptions, se quiser adicionar tanto o display personalizado quando o standard display adicione a tag ActionBar.DISPLAY_SHOW_HOME. 
 
 
-`
+
 	@Override
 	protected void onCreate(Bundle savedInstanceState) {
 
