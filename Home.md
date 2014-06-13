@@ -30,11 +30,10 @@ Outra forma de adicionar um custom layout e um standard é adicionando o método
 Quando for necessário ocultar o actionBar utilize o comando  FEATURE_ACTION_BAR antes da do comando setContentView();
 
 
-@Override
+	@Override
 	protected void onCreate(Bundle savedInstanceState) {
 		requestWindowFeature(Window.FEATURE_NO_TITLE);
 		setContentView(R.layout.activity_main);
-....
+		....
 }
 
-getWindow().requestFeature(Window.FEATURE_ACTION_BAR);
