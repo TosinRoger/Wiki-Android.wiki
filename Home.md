@@ -14,6 +14,7 @@ actionBar.setCustomView(R.layout.actionbar);
 actionBar.setDisplayOptions(ActionBar.DISPLAY_SHOW_CUSTOM | ActionBar.DISPLAY_SHOW_CUSTOM);
 
 }
+
 `
 
 Outra forma de adicionar um custom layout e um standard é adicionando o método show;
@@ -27,6 +28,7 @@ Outra forma de adicionar um custom layout e um standard é adicionando o método
 		actionBar.setDisplayOptions(ActionBar.DISPLAY_SHOW_CUSTOM | ActionBar.DISPLAY_SHOW_CUSTOM);
 
 }
+
 `
 
 ## Ocultando o actionBar
