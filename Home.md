@@ -35,5 +35,5 @@ Quando for necessário ocultar o actionBar utilize o comando  FEATURE_ACTION_BAR
 		requestWindowFeature(Window.FEATURE_NO_TITLE);
 		setContentView(R.layout.activity_main);
 		....
-}
+	}
 
