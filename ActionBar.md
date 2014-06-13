@@ -15,14 +15,13 @@ Alguns exemplos para criar um ActionBar personalizado. No onCreate adicione um l
 
 
 
-Outra forma de adicionar um custom layout e um standard é adicionando o método show;
+Outra forma de adicionar um custom layout e um standard layout é adicionando o método show;
 
 	@Override
 	protected void onCreate(Bundle savedInstanceState) {
 		ActionBar actionBar = getActionBar();
 		actionBar.show();
 		...
-		actionBar.setDisplayOptions(ActionBar.DISPLAY_SHOW_CUSTOM | ActionBar.DISPLAY_SHOW_CUSTOM);
 }
 
 
