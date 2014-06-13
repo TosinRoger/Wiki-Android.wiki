@@ -5,30 +5,24 @@ Alguns exemplos para criar um ActionBar personalizado. No onCreate adicione um l
 
 
 `
-@Override
+	@Override
 	protected void onCreate(Bundle savedInstanceState) {
-
-ActionBar actionBar = getActionBar();
-actionBar.setCustomView(R.layout.actionbar);
-...
-actionBar.setDisplayOptions(ActionBar.DISPLAY_SHOW_CUSTOM | ActionBar.DISPLAY_SHOW_CUSTOM);
-
+		ActionBar actionBar = getActionBar();
+		actionBar.setCustomView(R.layout.actionbar);
+		...
+		actionBar.setDisplayOptions(ActionBar.DISPLAY_SHOW_CUSTOM | ActionBar.DISPLAY_SHOW_CUSTOM);
 }
-
 `
 
 Outra forma de adicionar um custom layout e um standard é adicionando o método show;
 `
-@Override
+	@Override
 	protected void onCreate(Bundle savedInstanceState) {
-
 		ActionBar actionBar = getActionBar();
 		actionBar.show();
 		...
 		actionBar.setDisplayOptions(ActionBar.DISPLAY_SHOW_CUSTOM | ActionBar.DISPLAY_SHOW_CUSTOM);
-
 }
-
 `
 
 ## Ocultando o actionBar
