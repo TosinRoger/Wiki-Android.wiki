@@ -70,3 +70,55 @@ Na classe que estende o BaseAdapter é necessário adicionar um atributo ArrayLi
 
 
 ## BaseAdapter com HashMap
+
+Na classe que estende o BaseAdapter é necessário adicionar um atributo HashMap e seu respectivo setter, e também é necessário adicionar um array de string para percorrer o hashMap, além de implementar o método getView com a view que deseja listar.
+
+`public class AdapterCustomVIew extends BaseAdapter{`
+
+	private HashMap<YourKey,YourObject> hashMap;
+	private LayoutInflater layout;
+	private String[] keys;
+
+	public AdapterCustomVIew(Context context){
+		this.layout = (LayoutInflater) context.getSystemService(Context.LAYOUT_INFLATER_SERVICE);
+	}
+
+	public void setEvent(HashMap<YourKey,YourObject> hashMap){
+		this.hashMap = hashMap;
+		keys = hashMap.keySet().toArray(new String[hashMap.size()]);
+	}
+
+	@Override
+	public int getCount() {
+		// TODO Auto-generated method stub
+		return hashMap.length;
+	}
+	@Override
+	public Event getItem(int position) {
+		// TODO Auto-generated method stub
+		return hashMap.get(keys[position]);
+	}
+
+	@Override
+	public long getItemId(int position) {
+		// TODO Auto-generated method stub
+		return 0;
+	}
+	@Override
+	public View getView(int position, View convertView, ViewGroup parent) {
+		View view;
+		view = layout.inflate(R.layout.item_list, null);
+		
+		ImageView image;
+		TextView text;
+		
+		image = (ImageView) view.findViewById(R.id.imageView);
+		text  = (TextView)  view.findViewById(R.id.textView);
+		YourObject yourObject = getItem(position);
+		
+		//inicialize suas variáveis e adicione-as os layout
+		.....
+		return view;
+	}
+
+`}`
