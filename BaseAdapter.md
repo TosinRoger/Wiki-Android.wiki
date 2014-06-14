@@ -2,6 +2,7 @@
 
 O base adapter serve para listar view na activity, essa instancia geralmente é utilizada para view personalizadas. A priori é feita a construção do método BaseAdapter e passando como referencia no construtor o contexto da activity que requisita o base adapter. Posteriormente é feita a adição do array de dados, utilizando um setter, por fim o base adapter é adicionado na ListView.
 
+<pre>
 	protected void onCreate(Bundle savedInstanceState) {
 		super.onCreate(savedInstanceState);
 		setContentView(R.layout.activity);
@@ -15,12 +16,14 @@ O base adapter serve para listar view na activity, essa instancia geralmente é 
 
 		....
 	}
+</pre>
 
 ## BaseAdapter com List
 
 Na classe que estende o BaseAdapter é necessário adicionar um atributo ArrayList e seu respectivo setter, além de implementar o método getView com a view que deseja listar.
 
-`public class AdapterCustomVIew extends BaseAdapter{`
+<pre>
+public class AdapterCustomVIew extends BaseAdapter{
 
 	private List<YourObject> list;
 	private LayoutInflater layout;
@@ -66,14 +69,15 @@ Na classe que estende o BaseAdapter é necessário adicionar um atributo ArrayLi
 		return view;
 	}
 
-`}`
-
+}
+</pre>
 
 ## BaseAdapter com HashMap
 
 Na classe que estende o BaseAdapter é necessário adicionar um atributo HashMap e seu respectivo setter, e também é necessário adicionar um array de string para percorrer o hashMap, além de implementar o método getView com a view que deseja listar.
 
-`public class AdapterCustomVIew extends BaseAdapter{`
+<pre>
+public class AdapterCustomVIew extends BaseAdapter{
 
 	private HashMap<YourKey,YourObject> hashMap;
 	private LayoutInflater layout;
@@ -121,4 +125,5 @@ Na classe que estende o BaseAdapter é necessário adicionar um atributo HashMap
 		return view;
 	}
 
-`}`
+}
+</pre>
