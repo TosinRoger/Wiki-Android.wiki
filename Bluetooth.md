@@ -248,4 +248,4 @@ mBluetoothAdapter.closeProfileProxy(mBluetoothHeadset);
 </pre>
 
 ### Referência
-[1]. http://developer.android.com/guide/topics/connectivity/bluetooth.html, acesso em 14/06/2014
+* http://developer.android.com/guide/topics/connectivity/bluetooth.html, acesso em 14/06/2014
