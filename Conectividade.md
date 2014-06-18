@@ -1,6 +1,9 @@
 # Conectividade
 ## Bluetooth
 
+1. [Bluetooth]()
+2. [Network](https://github.com/TosinRoger/Wiki-Android/wiki/Network)
+
 Primeiramente para acessar o bluetooth do celular é necessário adicionar algumas permissões no AndroidManifest.xml.
 
 `<uses-permission android:name="android.permission.BLUETOOTH" />`
