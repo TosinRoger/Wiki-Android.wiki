@@ -17,5 +17,5 @@ Por último é feita uma verificação se o NetworkInfo é nulo significa que os
 	 }
 </pre>
 
-### Referência
-* http://developer.android.com/reference/android/net/NetworkInfo.html
+### Referência/
+* http://developer.android.com/reference/android/net/NetworkInfo.html, Acessado em 18/06/2014
