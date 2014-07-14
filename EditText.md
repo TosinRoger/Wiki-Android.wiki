@@ -4,7 +4,7 @@
 Quanto houver necessidade de compactar um texto para aparecer reticências. Adicione a seguinte tag no .xml
 
 
-<pre>
+
  
 
      <TextView
@@ -16,4 +16,4 @@ Quanto houver necessidade de compactar um texto para aparecer reticências. Adic
           android:singleLine="true"
           ......
           />
-</pre>
+
