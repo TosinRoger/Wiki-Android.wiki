@@ -6,6 +6,7 @@ Welcome to the Wiki-Android wiki!
 
 ### View
 * [ActionBar](https://github.com/TosinRoger/Examples/wiki/ActionBar)
+* [EditText](https://github.com/TosinRoger/Wiki-Android/wiki/EditText)
 * [FrameLayout](https://github.com/TosinRoger/Wiki-Android/wiki/Frame-Layout)
 * [FormWidget](https://github.com/TosinRoger/Wiki-Android/wiki/Form-widget)
 * [Layout personalizado](https://github.com/TosinRoger/Wiki-Android/wiki/Layout-personalizado)
