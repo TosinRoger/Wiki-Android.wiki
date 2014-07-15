@@ -9,6 +9,7 @@ Welcome to the Wiki-Android wiki!
 * [EditText](https://github.com/TosinRoger/Wiki-Android/wiki/EditText)
 * [FrameLayout](https://github.com/TosinRoger/Wiki-Android/wiki/Frame-Layout)
 * [FormWidget](https://github.com/TosinRoger/Wiki-Android/wiki/Form-widget)
+* [Intent](https://github.com/TosinRoger/Wiki-Android/wiki/Intent)
 * [Layout personalizado](https://github.com/TosinRoger/Wiki-Android/wiki/Layout-personalizado)
 * [ListView](https://github.com/TosinRoger/Wiki-Android/wiki/ListView)
 
