@@ -15,3 +15,6 @@ Welcome to the Wiki-Android wiki!
 
 ### Adapter
 * [BaseAdapter](https://github.com/TosinRoger/Wiki-Android/wiki/BaseAdapter)
+
+### Metodos de requisição
+* [AsyncTask](https://github.com/TosinRoger/Wiki-Android/wiki/Listener-&-AsyncTask)
