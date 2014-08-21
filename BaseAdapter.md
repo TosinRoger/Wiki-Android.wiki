@@ -17,6 +17,44 @@ O base adapter serve para listar view na activity, essa instancia geralmente é 
 		....
 	}
 </pre>
+## BaseAdapter com List utilizando ViewHolder
+
+O novo padrão para baseAdapter é utilizar o ViewHolder.
+
+<pre>
+	@Override
+	public View getView(int position, View convertView, ViewGroup parent) {
+		ViewHolder viewHolder = new ViewHolder();
+		
+		//se o convertView estiver vazio seta com a view dejesa
+		if(convertView == null){
+			LayoutInflater inflater = ((Activity) context).getLayoutInflater();
+			convertView = inflater.inflate(R.layout.item_menu, parent, false);
+		}
+		//senão retorna a view
+		else{
+			viewHolder = (ViewHolder)convertView.getTag();
+		}
+		//recupera a informação a ser adicionada na view
+		String text = list[position];
+		if(text != null ){
+			//adiciona os itens da view no viewHolder
+			viewHolder.text = (TextView) convertView.findViewById(R.id.textView);
+			//adiciona as informações nos campos do viewHolder
+			viewHolder.text.setText(text);
+			//adiciona o viewHolder na view que será retornada utilizando o convertView.setTag()
+			convertView.setTag(viewHolder);
+		}
+		return convertView;
+	}
+	//classe que receberá todos os componentes da view 
+	static class ViewHolder {
+		TextView text;
+		ImageView icon;
+	}
+</pre>
+
+
 
 ## BaseAdapter com List
 
