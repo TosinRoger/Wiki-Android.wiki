@@ -3,10 +3,6 @@
 
 Quanto houver necessidade de compactar um texto para aparecer reticências. Adicione a seguinte tag no .xml
 
-
-
- 
-
      <TextView
           android:id="@+id/textView"
           android:layout_width="fill_parent"
@@ -17,3 +13,10 @@ Quanto houver necessidade de compactar um texto para aparecer reticências. Adic
           ......
           />
 
+### Ocultar o teclado do editText
+
+Para ocultar o teclado de qualquer elemento da activity basta adicionar a seguinte tag no AndroidManifest.xml da activity
+
+<pre>
+android:windowSoftInputMode="stateHidden" 
+</pre>
