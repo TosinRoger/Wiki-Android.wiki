@@ -35,4 +35,41 @@ Quando for necessário ocultar o actionBar utilize o comando  FEATURE_ACTION_BAR
 		setContentView(R.layout.activity_main);
 		....
 	}
-</re>
+</pre>
+
+## Ativando o voltar do actionBar
+
+Para ativar o voltar basta adicionar o seguinte código no inicio do onCreate:
+
+<pre>
+	@Override
+	protected void onCreate(Bundle savedInstanceState) {
+		// TODO Auto-generated method stub
+		super.onCreate(savedInstanceState);
+		setContentView(R.layout.main_activity);
+		
+		getActionBar().setDisplayHomeAsUpEnabled(true);
+		
+		....
+		
+	}
+</pre>
+
+Para ativar o clique de voltar do actionBar é necessário implementar o seguinte método:
+
+<pre>
+	@Override
+	public boolean onOptionsItemSelected(MenuItem item) {
+	    // Handle action bar item clicks here. The action bar will
+	    // automatically handle clicks on the Home/Up button, so long
+	    // as you specify a parent activity in AndroidManifest.xml.
+	    switch (item.getItemId()){
+	        case android.R.id.home:
+	            finish();
+	            return true;
+	        default:
+	            return super.onOptionsItemSelected(item);
+	    }
+	}
+</pre>
+O método deve ser implementado na classe que conterá o botão de voltar. Lembrando que a classe deve extender de android.app.Activity
