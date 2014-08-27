@@ -11,4 +11,4 @@ Intent intent = new Intent();
 </pre>
 
 
-Para cada tipo de extensão há um MINE Type especifico. Segue link para lista com os MINE Types: http://www.freeformatter.com/mime-types-list.html
+Para cada tipo de extensão há um MINE Type especifico. Segue link para lista com os MINE Types: http://www.freeformatter.com/mime-types-list.html#mime-types-list
