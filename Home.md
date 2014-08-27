@@ -21,4 +21,4 @@ Welcome to the Wiki-Android wiki!
 * [Tipos de métodos de requisições ](https://github.com/TosinRoger/Wiki-Android/wiki/Tipos-de-requisi%C3%A7%C3%B5es-do-AsyncTask)
 * [Parse dos dados da requisição](https://github.com/TosinRoger/Wiki-Android/wiki/Parse-dos-dados-da-internet)
 ### Outros recursos
-* [Recursos]()
+* [Recursos](https://github.com/TosinRoger/Wiki-Android/wiki/Recursos)
