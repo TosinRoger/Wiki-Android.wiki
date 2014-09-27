@@ -22,4 +22,5 @@ Welcome to the Wiki-Android wiki!
 * [Parse dos dados da requisição](https://github.com/TosinRoger/Wiki-Android/wiki/Parse-dos-dados-da-internet)
 
 ### Outros recursos
+* [Handler](https://github.com/TosinRoger/Wiki-Android/wiki/Handler)
 * [Recursos](https://github.com/TosinRoger/Wiki-Android/wiki/Recursos)
