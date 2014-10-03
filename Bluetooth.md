@@ -1,7 +1,7 @@
 Primeiramente para acessar o bluetooth do celular é necessário adicionar algumas permissões no AndroidManifest.xml.
-
-`<uses-permission android:name="android.permission.BLUETOOTH" />`
-
+<pre>
+&lt;uses-permission android:name="android.permission.BLUETOOTH" />
+</pre>
 Antes da aplicação se comunicar com o bluetooth é preciso verificar se o suporte ao bluetooth está ativado. 
 
 O BluetoothAdapter é necessário para toda e qualquer Bluetooth activity. Para obter o BluetoothAdapter, chame  o método estático getDefaultAdapter() . Isso retorna uma BluetoothAdapter que representa o próprio adaptador Bluetooth do dispositivo (o rádio Bluetooth). Há um adaptador Bluetooth para todo o sistema, e sua aplicação pode interagir com ele usando este objeto. Se getDefaultAdapter() retorna nulo, então o dispositivo não suporta Bluetooth e sua história termina aqui. Por exemplo:
