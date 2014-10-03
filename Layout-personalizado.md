@@ -6,24 +6,26 @@ Uma técnica para tornar o layout mais bonito é colocar bordas arredondadas, pa
 
 shape_background.xml
 
-`<?xml version="1.0" encoding="utf-8"?>`
-<shape xmlns:android="http://schemas.android.com/apk/res/android" >
-   <pre> `<solid android:color="#ff363636" />`</pre>
+<pre>
+&lt;?xml version="1.0" encoding="utf-8"?>
+&lt;shape xmlns:android="http://schemas.android.com/apk/res/android" >
+   &lt;solid android:color="#ff363636" />
 
-    <stroke
+    &lt;stroke
         android:width="3dp"
         android:color="#363636" />
 
-    <padding
+    &lt;padding
         android:bottom="1dp"
         android:left="1dp"
         android:right="1dp"
         android:top="1dp" />
 
-    <corners
+    &lt;corners
         android:bottomLeftRadius="7dp"
         android:bottomRightRadius="7dp"
         android:topLeftRadius="7dp"
         android:topRightRadius="7dp" />
-`</shape>`
+&lt;/shape>
 
+</pre>
