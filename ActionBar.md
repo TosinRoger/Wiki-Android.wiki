@@ -46,6 +46,34 @@ Para alterar somente o background do actionbar basta criar um theme em "res/valu
 &lt;/resources>
 </pre>
 
+### Sobrepondo a activity
+
+para sobrepor a activity basta adicionar a seguinte tag:
+
+<pre>
+&lt;item name="android:windowActionBarOverlay">true&lt;/item>
+</pre>
+
+como no exemplo
+
+<pre>
+&lt;?xml version="1.0" encoding="utf-8"?>
+&lt;resources>
+    &lt;!-- the theme applied to the application or activity -->
+    &lt;style name="CustomActionBarTheme"
+           parent="@android:style/Theme.Holo.Light.DarkActionBar">
+        &lt;item name="android:actionBarStyle">@style/MyActionBar</item>
+       &lt;item name="android:windowActionBarOverlay">true&lt;/item>
+    &lt;/style>
+
+    &lt;!-- ActionBar styles -->
+    &lt;style name="MyActionBar"
+           &lt;parent="@android:style/Widget.Holo.Light.ActionBar.Solid.Inverse">
+        &lt;item name="android:background">@drawable/actionbar_background</item>
+    &lt;/style>
+&lt;/resources>
+</pre>
+
 Em seguida é só adicionar o theme na applicação do manifest
 <pre>
 &lt;application android:theme="@style/CustomActionBarTheme" ... />
