@@ -25,6 +25,32 @@ Outra forma de adicionar um custom layout e um standard layout é adicionando o 
 	}
 </pre>
 
+### Custom background actionBar
+
+Para alterar somente o background do actionbar basta criar um theme em "res/values/themes.xml"
+
+<pre>
+?xml version="1.0" encoding="utf-8"?>
+resources>
+    !-- the theme applied to the application or activity -->
+    style name="CustomActionBarTheme"
+           parent="@android:style/Theme.Holo.Light.DarkActionBar">
+        item name="android:actionBarStyle">@style/MyActionBar</item>
+    /style>
+
+    !-- ActionBar styles -->
+    style name="MyActionBar"
+           parent="@android:style/Widget.Holo.Light.ActionBar.Solid.Inverse">
+        item name="android:background">@drawable/actionbar_background</item>
+    /style>
+/resources>
+</pre>
+
+Em seguida é só adicionar o theme na applicação do manifest
+<pre>
+application android:theme="@style/CustomActionBarTheme" ... />
+</pre>
+
 ## Ocultando o actionBar
 Quando for necessário ocultar o actionBar utilize o comando  FEATURE_ACTION_BAR antes da do comando setContentView();
 
