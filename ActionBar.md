@@ -30,25 +30,25 @@ Outra forma de adicionar um custom layout e um standard layout é adicionando o 
 Para alterar somente o background do actionbar basta criar um theme em "res/values/themes.xml"
 
 <pre>
-?xml version="1.0" encoding="utf-8"?>
-resources>
-    !-- the theme applied to the application or activity -->
-    style name="CustomActionBarTheme"
+&lt;?xml version="1.0" encoding="utf-8"?>
+&lt;resources>
+    &lt;!-- the theme applied to the application or activity -->
+    &lt;style name="CustomActionBarTheme"
            parent="@android:style/Theme.Holo.Light.DarkActionBar">
-        item name="android:actionBarStyle">@style/MyActionBar</item>
-    /style>
+        &lt;item name="android:actionBarStyle">@style/MyActionBar</item>
+    &lt;/style>
 
-    !-- ActionBar styles -->
-    style name="MyActionBar"
-           parent="@android:style/Widget.Holo.Light.ActionBar.Solid.Inverse">
-        item name="android:background">@drawable/actionbar_background</item>
-    /style>
-/resources>
+    &lt;!-- ActionBar styles -->
+    &lt;style name="MyActionBar"
+           &lt;parent="@android:style/Widget.Holo.Light.ActionBar.Solid.Inverse">
+        &lt;item name="android:background">@drawable/actionbar_background</item>
+    &lt;/style>
+&lt;/resources>
 </pre>
 
 Em seguida é só adicionar o theme na applicação do manifest
 <pre>
-application android:theme="@style/CustomActionBarTheme" ... />
+&lt;application android:theme="@style/CustomActionBarTheme" ... />
 </pre>
 
 ## Ocultando o actionBar
