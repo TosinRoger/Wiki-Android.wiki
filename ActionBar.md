@@ -45,6 +45,10 @@ Para alterar somente o background do actionbar basta criar um theme em "res/valu
     &lt;/style>
 &lt;/resources>
 </pre>
+Em seguida é só adicionar o theme na applicação do manifest ou individualmente em cada activity
+<pre>
+&lt;application android:theme="@style/CustomActionBarTheme" ... />
+</pre>
 
 ### Sobrepondo a activity
 
@@ -74,7 +78,7 @@ como no exemplo
 &lt;/resources>
 </pre>
 
-Em seguida é só adicionar o theme na applicação do manifest
+Em seguida é só adicionar o theme na applicação do manifest ou individualmente em cada activity
 <pre>
 &lt;application android:theme="@style/CustomActionBarTheme" ... />
 </pre>
