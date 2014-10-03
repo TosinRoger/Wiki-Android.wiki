@@ -2,8 +2,8 @@
 ### Compactar texto
 
 Quanto houver necessidade de compactar um texto para aparecer reticências. Adicione a seguinte tag no .xml
-
-     <TextView
+<pre>
+     &lt;TextView
           android:id="@+id/textView"
           android:layout_width="fill_parent"
           android:layout_height="wrap_content"
@@ -12,6 +12,7 @@ Quanto houver necessidade de compactar um texto para aparecer reticências. Adic
           android:singleLine="true"
           ......
           />
+</pre>
 
 ### Ocultar o teclado do editText
 
