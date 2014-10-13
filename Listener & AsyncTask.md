@@ -59,7 +59,7 @@ Caso esteja utilizando um objetodo model e não seja necessário atualizar a vie
 class RequestTask extends AsyncTask<String, String, Bitmap>{
 		
 	//variáveis
-	private asyncTaskLoaderListener();
+	private asyncTaskLoaderListener listener;
 
 	public RequestTask() {
 		super();
