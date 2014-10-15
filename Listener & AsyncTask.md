@@ -56,7 +56,7 @@ O problema que surgue na utilização do AsyncTask é que sempre é necessário 
 Caso esteja utilizando um objetodo model e não seja necessário atualizar a view é necessário implementar um listener. E no onPostExecute chamar o listener.
 
 <pre>
-class RequestTask extends AsyncTask<String, String, Bitmap>{
+class RequestTask extends AsyncTask &lt;String, String, Bitmap> {
 		
 	//variáveis
 	private asyncTaskLoaderListener listener;
@@ -100,7 +100,7 @@ public class However{
 	request = new RequestTask(new RequestTask.asyncTaskLoaderListener() {
 
 		@Override
-		public void onImageDownloaded(Bitmap object) {
+		public void onAsyncTaskDownloaded(Object object) {
 			//aqui vai o vai o código quando a requisição terminar
 			imageView.setImageBitmap(result);
 		}							
