@@ -4,7 +4,7 @@ O asyncTask pemite fazer requisições na internet de forma assíncrona. O async
 No exemplo é retornado uma imagem.
 
 <pre>
-class RequestTask extends AsyncTask Object, Object, Object{
+class RequestTask extends AsyncTask &lt;Object, Object, Object>{
 		
 	    private ImageView imageView;
 		
