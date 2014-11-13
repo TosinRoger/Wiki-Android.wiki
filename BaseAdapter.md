@@ -31,6 +31,9 @@ O novo padrão para baseAdapter é utilizar o ViewHolder.
 			//o context é passado pelo construtor da classe
 			LayoutInflater inflater = ((Activity) context).getLayoutInflater();
 			convertView = inflater.inflate(R.layout.item_menu, parent, false);
+
+			// salva o holder como uma view
+			convertView.setTag(viewHolder);
 		}
 		//senão retorna a view
 		else{
