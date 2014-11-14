@@ -24,4 +24,5 @@ Welcome to the Wiki-Android wiki!
 
 ### Outros recursos
 * [Handler](https://github.com/TosinRoger/Wiki-Android/wiki/Handler)
+* [Immersive Mode](https://github.com/TosinRoger/Wiki-Android/wiki/Immersive-Mode)
 * [Recursos](https://github.com/TosinRoger/Wiki-Android/wiki/Recursos)
