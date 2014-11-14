@@ -6,7 +6,10 @@ Esses métodos fazem com que a tela fique em fullscreem, ocultando a barra de no
 * O controlsView é uma referencia do Layout, quando esse layout é pressionado a barra de notificações alterna entre oculto e visível;
 * O INITIAL_HIDE_DELAY é o tempo que deseja que o menu fique visível;
 
-
+NOTA:
+Alternando entre View.SYSTEM_UI_FLAG_IMMERSIVE e View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY no método hideSystemUI() será possível apresentar a barra de 2 maneiras:
+View.SYSTEM_UI_FLAG_IMMERSIVE - mostra a barra por completo, como se não houvesse o modo fullscreen
+View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY - monstra barra translucida em cima da aplicação.
 
 Na activity adicione o seguinte código:
 
