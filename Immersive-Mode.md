@@ -30,6 +30,7 @@ Na activity adicione o seguinte código:
         ...
     }
 
+
 	private void confFullScreen(){
 		 final View controlsView = findViewById(R.id.MainActivityFullscreen_content_controls);
 	        
