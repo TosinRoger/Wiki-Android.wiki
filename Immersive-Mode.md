@@ -29,7 +29,21 @@ Na activity adicione o seguinte código:
         	this.confFullScreen();
         ...
     }
+  @Override
+  public void onWindowFocusChanged(boolean hasFocus) {
+      super.onWindowFocusChanged(hasFocus);
 
+      // When the window loses focus (e.g. the action overflow is shown),
+      // cancel any pending hide action. When the window gains focus,
+      // hide the system UI.
+      if(Build.VERSION.SDK_INT >= Build.VERSION_CODES.KITKAT){
+	        if (hasFocus) {
+	            delayedHide(INITIAL_HIDE_DELAY);
+	        } else {
+	            mHideHandler.removeMessages(0);
+	        }
+      }
+  }
 
 	private void confFullScreen(){
 		 final View controlsView = findViewById(R.id.MainActivityFullscreen_content_controls);
