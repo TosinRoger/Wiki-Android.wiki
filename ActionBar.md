@@ -50,6 +50,26 @@ Em seguida é só adicionar o theme na applicação do manifest ou individualmen
 &lt;application android:theme="@style/CustomActionBarTheme" ... />
 </pre>
 
+### ActionBar Translucido
+
+Para tornar o actionbar translucido basta colocar os seguintes comandos na declaração da activity:
+
+<pre>
+	@Override
+	protected void onCreate(Bundle savedInstanceState) {
+		// TODO Auto-generated method stub
+		super.onCreate(savedInstanceState);
+		getWindow().requestFeature(Window.FEATURE_ACTION_BAR_OVERLAY);
+		setContentView(R.layout.activity);
+		
+		actionBar = getActionBar();	
+		actionBar.setBackgroundDrawable(new ColorDrawable(Color.parseColor("#330000ff")));
+		actionBar.setStackedBackgroundDrawable(new ColorDrawable(Color.parseColor("#55000000")));
+		
+		...
+	}
+</pre>
+
 ### Sobrepondo a activity
 
 para sobrepor a activity basta adicionar a seguinte tag:
