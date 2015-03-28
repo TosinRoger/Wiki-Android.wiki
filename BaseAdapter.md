@@ -26,7 +26,7 @@ O novo padrão para baseAdapter é utilizar o ViewHolder.
 	public View getView(int position, View convertView, ViewGroup parent) {
 		ViewHolder viewHolder = new ViewHolder();
 		
-		//se o convertView estiver vazio seta com a view dejesa
+		//se o convertView estiver vazio seta com a view Holder
 		if(convertView == null){
 			//o context é passado pelo construtor da classe
 			LayoutInflater inflater = ((Activity) context).getLayoutInflater();
