@@ -9,10 +9,10 @@ shape_background.xml
 <pre>
 &lt;?xml version="1.0" encoding="utf-8"?>
 &lt;shape xmlns:android="http://schemas.android.com/apk/res/android" >
-   &lt!;-- cor fundo -->
+   &lt;-- cor fundo -->
    &lt;solid android:color="#ff363636" />
 
-    &lt!;-- cor borda -->
+    &lt;-- cor borda -->
     &lt;stroke
         android:width="3dp"
         android:color="#363636" />
