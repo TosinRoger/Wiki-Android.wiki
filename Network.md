@@ -17,5 +17,13 @@ Por último é feita uma verificação se o NetworkInfo é nulo significa que os
 	 }
 </pre>
 
+Lembrar que é necessário adicionar as seguintes permissõs:
+
+<pre>
+
+&lt;uses-permission android:name="android.permission.INTERNET" />
+&lt;uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+</pre>
+
 ### Referência/
 * http://developer.android.com/reference/android/net/NetworkInfo.html, Acessado em 18/06/2014
