@@ -98,7 +98,7 @@ public class DialogConfirmation extends Activity {
 	public DialogConfirmation (final Context context, final Object OBJECTO_A_SER_ANALISADO){
 		
 		AlertDialog.Builder builder = new AlertDialog.Builder(context);
-		builder.setMessage("Deseja remover este ingresso?");
+		builder.setMessage("Deseja remover este item?");
 		builder.setPositiveButton("SIM", new DialogInterface.OnClickListener() {
 			
 			@Override
