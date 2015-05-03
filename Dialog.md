@@ -83,7 +83,7 @@ import android.content.Context;
 import android.content.DialogInterface;
 import android.os.Handler;
 
-public class DialogRemoveTicket extends Activity {
+public class DialogConfimation extends Activity {
 
 	// ===============================================================
 	// ATTRIBUTES
