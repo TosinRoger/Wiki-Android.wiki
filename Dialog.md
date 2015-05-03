@@ -95,7 +95,7 @@ public class DialogConfimation extends Activity {
 	// CONSTRUTOR
 	//================================================================
 	
-	public DialogRemoveTicket(final Context context, final Ticket ticket){
+	public DialogConfimation (final Context context, final Ticket ticket){
 		
 		AlertDialog.Builder builder = new AlertDialog.Builder(context);
 		builder.setMessage("Deseja remover este ingresso?");
