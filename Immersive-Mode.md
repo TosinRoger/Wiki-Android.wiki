@@ -46,6 +46,7 @@ Na activity adicione o seguinte código:
   }
 
 	private void confFullScreen(){
+		 // aqui vai o id do layout base da activity que terá o immersive (geralmente um linear)
 		 final View controlsView = findViewById(R.id.MainActivityFullscreen_content_controls);
 	        
 	        controlsView.setClickable(true);
