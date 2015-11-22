@@ -14,6 +14,7 @@ Welcome to the Wiki-Android wiki!
 * [Layout personalizado](https://github.com/TosinRoger/Wiki-Android/wiki/Layout-personalizado)
 * [ListView](https://github.com/TosinRoger/Wiki-Android/wiki/ListView)
 * [Radio Button](https://github.com/TosinRoger/Wiki-Android/wiki/RadioButton)
+* [Template RecyclerView]()
 * [Select Image Button](https://github.com/TosinRoger/Wiki-Android/wiki/Switch-icon)
 
 ### Adapter
