@@ -24,6 +24,8 @@ public class MyAdapter_Adapter  extends RecyclerView.Adapter<RecyclerView.ViewHo
     }
 
     public void add(int position, Object object) {
+        //list.add(object);
+        notifyItemInserted(position);
     }
 
     public void clear() {
