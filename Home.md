@@ -6,6 +6,7 @@ Welcome to the Wiki-Android wiki!
 
 ### Template
 * [Template RecyclerView](https://github.com/TosinRoger/Wiki-Android/wiki/Template-RecyclerView)
+* [Template Linha RecyclerView] (https://github.com/TosinRoger/Wiki-Android/wiki/Decoreate-Space-recycler)
 
 ### View
 * [ActionBar](https://github.com/TosinRoger/Examples/wiki/ActionBar)
