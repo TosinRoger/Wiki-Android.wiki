@@ -4,6 +4,9 @@ Welcome to the Wiki-Android wiki!
 * [Bluetooth](https://github.com/TosinRoger/Wiki-Android/wiki/Bluetooth)
 * [Network](https://github.com/TosinRoger/Wiki-Android/wiki/Network)
 
+### Template
+* [Template RecyclerView](https://github.com/TosinRoger/Wiki-Android/wiki/Template-RecyclerView)
+
 ### View
 * [ActionBar](https://github.com/TosinRoger/Examples/wiki/ActionBar)
 * [Dialog](https://github.com/TosinRoger/Wiki-Android/wiki/Dialog)
@@ -14,7 +17,6 @@ Welcome to the Wiki-Android wiki!
 * [Layout personalizado](https://github.com/TosinRoger/Wiki-Android/wiki/Layout-personalizado)
 * [ListView](https://github.com/TosinRoger/Wiki-Android/wiki/ListView)
 * [Radio Button](https://github.com/TosinRoger/Wiki-Android/wiki/RadioButton)
-* [Template RecyclerView](https://github.com/TosinRoger/Wiki-Android/wiki/Template-RecyclerView)
 * [Select Image Button](https://github.com/TosinRoger/Wiki-Android/wiki/Switch-icon)
 
 ### Adapter
