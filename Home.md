@@ -7,6 +7,7 @@ Welcome to the Wiki-Android wiki!
 ### Template
 * [Template RecyclerView](https://github.com/TosinRoger/Wiki-Android/wiki/Template-RecyclerView)
 * [Template espaços itens RecyclerView] (https://github.com/TosinRoger/Wiki-Android/wiki/Decoreate-Space-recycler)
+* [Template Permissões Android 6](https://github.com/TosinRoger/Wiki-Android/wiki/Template-Permiss%C3%B5es-android-6)
 
 ### View
 * [ActionBar](https://github.com/TosinRoger/Examples/wiki/ActionBar)
