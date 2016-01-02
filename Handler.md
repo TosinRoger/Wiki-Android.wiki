@@ -16,5 +16,6 @@ Deve-se passar o handler por parametro e quando finalizar o processo deve-se exe
 	Message msg = new Message();
 	msg.arg1 = 123;
 	msg.arg2 = 456;
+	msg.obj = new Pessoa();
 	handler.sendMessage(msg);
 </pre>
