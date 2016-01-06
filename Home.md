@@ -30,6 +30,7 @@ Welcome to the Wiki-Android wiki!
 * [Parse dos dados da requisição](https://github.com/TosinRoger/Wiki-Android/wiki/Parse-dos-dados-da-internet)
 
 ### Outros recursos
+* [Gradle](https://github.com/TosinRoger/Wiki-Android/wiki/Ajustes-no-gradle)
 * [Handler](https://github.com/TosinRoger/Wiki-Android/wiki/Handler)
 * [Immersive Mode](https://github.com/TosinRoger/Wiki-Android/wiki/Immersive-Mode)
 * [Recursos](https://github.com/TosinRoger/Wiki-Android/wiki/Recursos)
