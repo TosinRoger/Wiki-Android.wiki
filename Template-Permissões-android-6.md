@@ -55,7 +55,7 @@ public class PermissionUtils {
 Chame no código o seguinte comando:
 
 <pre>
-PermissionUtils.validate(getActivity(), 0, PermissionUtils.permissoes);
+PermissionUtils.validate(getActivity(), 171, PermissionUtils.permissoes);
 </pre>
 ele irá retorna no metodo a seguir;
 
