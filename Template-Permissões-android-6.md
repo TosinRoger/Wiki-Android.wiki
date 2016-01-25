@@ -44,7 +44,7 @@ public class PermissionUtils {
         list.toArray(newPermissions);
 
         // Solicita permissão
-        ActivityCompat.requestPermissions(activity, newPermissions, 1);
+        ActivityCompat.requestPermissions(activity, newPermissions, 171);
 
         return false;
     }
@@ -65,7 +65,7 @@ Implemente este retorno na activity ou fragmento que irá chamar as permissoes.
     @Override
     public void onRequestPermissionsResult(int requestCode, String permissions[], int[] grantResults) {
         switch (requestCode) {
-            case 0: {
+            case 171: {
                 if (grantResults.length != 0 && grantResults[0] == PackageManager.PERMISSION_GRANTED)      {
                     // Usuário aceitou a permissão!
                 } else {
