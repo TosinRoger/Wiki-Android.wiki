@@ -49,6 +49,36 @@ public class PermissionUtils {
         return false;
     }
 
+    /**
+     * Avisa usuario sobre a permissao negada
+     * @param activity
+     * @param msg
+     */
+    public static void showMessage(Activity activity, String msg) {
+        AlertDialog.Builder builder = new AlertDialog.Builder(activity);
+        builder.setTitle("Atenção");
+        //                    builder.setIcon(R.drawable.alert_octagon);
+        builder.setMessage(msg);
+        builder.setPositiveButton("Ok", new DialogInterface.OnClickListener() {
+            @Override
+            public void onClick(DialogInterface dialog, int which) {
+
+            }
+        });
+        builder.create();
+        builder.show();
+    }
+
+    /**
+     * Verifica se uma permissao foi garantida
+     * @param activity
+     * @param permission Manifest.permission.CALL_PHONE
+     * @return TRUE or FALSE
+     */
+    public static boolean checkSinglePermission(Activity activity, String permission) {
+        return ContextCompat.checkSelfPermission(activity, permission) == PackageManager.PERMISSION_GRANTED;
+    }
+
 }
 </pre>
 
