@@ -5,6 +5,7 @@ Welcome to the Wiki-Android wiki!
 * [Network](https://github.com/TosinRoger/Wiki-Android/wiki/Network)
 
 ### Template
+* [Mensagem de erro HTTP](https://github.com/TosinRoger/Wiki-Android/wiki/Notifica%C3%A7%C3%A3o-de-errro-HTTP)
 * [Template RecyclerView](https://github.com/TosinRoger/Wiki-Android/wiki/Template-RecyclerView)
 * [Template espaços itens RecyclerView] (https://github.com/TosinRoger/Wiki-Android/wiki/Decoreate-Space-recycler)
 * [Template Permissões Android 6](https://github.com/TosinRoger/Wiki-Android/wiki/Template-Permiss%C3%B5es-android-6)
